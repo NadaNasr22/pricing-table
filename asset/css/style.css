@@ -1,0 +1,80 @@
+h1 {
+    text-align: center;
+    padding: 3%;
+}
+
+hr {
+    width: 7%;
+    padding: 1px;
+    background-color: #2500ffba;
+    margin-top: -34px;
+    margin-bottom: 3%;
+}
+
+.BOXS {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.frist-box {
+    border: 1px solid #0000ff52;
+    width: 195px;
+    height: 349px;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.second-box {
+    border: 1px solid #0000ff52;
+    width: 235px;
+    height: 372px;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.third-box {
+    border: 1px solid #0000ff52;
+    width: 188px;
+    height: 376px;
+    text-align: center;
+    border-radius: 14px;
+    padding: 5px
+}
+
+.frist-box h4,
+.second-box h4,
+.third-box h4 {
+    margin-block: 29px;
+}
+
+.BOX-P {
+    border: 2px solid #0000ff73;
+    border-radius: 50%;
+    width: 67px;
+    height: 52px;
+    margin: auto;
+    font-weight: bold;
+}
+
+.BOX-P span {
+    font-weight: normal;
+}
+
+.frist-box p,
+.second-box p,
+.third-box p {
+    padding: 4px;
+}
+
+.frist-box button,
+.second-box button,
+.third-box button {
+    border-radius: 11px;
+    padding-inline: 51px;
+    padding-block: 6px;
+    background-color: #80808040;
+    color: #009fffcc;
+    border: 1px solid #2500ffed;
+    margin-block: 19px;
+}
